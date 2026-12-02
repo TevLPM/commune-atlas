@@ -1,8 +1,5 @@
 # Commune Atlas : sans installation
 
-> Variante de style « intermédiaire » : mêmes fonctionnalités que la version population, mais un habillage plus sobre (contours fins, fonds unis et pâles, titres en Fredoka semi-grasse, sans effet de contour). Le bloc « STYLE INTERMÉDIAIRE » en fin de feuille de style se règle ou se retire pour retrouver le thème jeu.
-
-
 Décompressez cette archive, puis double-cliquez sur `Commune-Atlas-Intermediaire.html`. Ouvrez-le dans Edge, Chrome ou Firefox récent : aucun Python, serveur, terminal ou droit administrateur n’est nécessaire.
 
 ## Garder votre collection
@@ -43,7 +40,10 @@ Le catalogue, les silhouettes des communes, la carte des découvertes, les popul
 - **Personnalisation esthétique directe dans le HTML** : ouvrez `Commune-Atlas-Intermediaire.html` dans un éditeur de texte (Bloc-notes, Notepad++, VS Code) et cherchez `PERSONNALISATION ESTHÉTIQUE` tout en haut du fichier pour modifier les couleurs, les raretés, les polices ou le rendu des cartes.
 - **Évolution exponentielle des communes** : chaque commune commence au niveau 1 (`Nv. 1`) et évolue grâce à vos doublons : 1 doublon supplémentaire pour le niveau 2 (2 exemplaires cumulés), 2 de plus pour le niveau 3 (4 cumulés), 4 de plus pour le niveau 4 (8 cumulés), et ainsi de suite en doublant à chaque palier. Chaque palier coûte aussi des pièces : ×1, ×3, ×8 puis ×20 le prix de vente d’un exemplaire classique. Une carte chromatique peut fusionner avec des classiques et reste conservée. Le badge de niveau suit un dégradé de couleurs de 1 à 5. Faites évoluer vos communes à l’unité depuis leur fiche ou d’un coup avec « Faire évoluer » dans « Ma collection ». Les niveaux acquis sont définitifs et vos doublons investis restent comptabilisés pour les succès.
 - **Carte départementale épurée** : dans « L’atlas », dès que vous sélectionnez un département, le contour départemental s’efface pour laisser apparaître uniquement les polygones des communes, sans double contour discordant.
-- **Recharge accélérée à 60 secondes** : +1 énergie toutes les 60 secondes (au lieu de 90 secondes), jusqu’à 10 énergies maximum.
+- **Nouveautés de décembre** : quêtes du jour (onglet Succès, 70 à 100 pièces chacune) avec énergies bonus, tickets de combat gagnés en ouvrant des paquets (un départ en expédition coûte 1 ticket), butin du deck affronté, bonus des communes insulaires, recherche par numéro de département exacte dans l’éditeur de deck et deck sélectionné mémorisé au rechargement.
+- **Recharge toutes les 3 minutes** : +1 énergie toutes les 3 minutes, jusqu’à 10 énergies de réserve ; les énergies bonus (quêtes et succès, de 2 à 10 par succès) s’y ajoutent.
+- **Tout ouvrir** : un bouton ouvre d’un coup tous les paquets disponibles (50 au maximum) et regroupe les cartes tirées.
+- **Boutique personnelle** : chaque partie a sa propre sélection de cartes, différente de celle de vos camarades.
 - **Expéditions** : enregistrez jusqu’à huit decks de cinq communes, repérez un parcours et affrontez cinq adversaires. Il faut battre deux statistiques à chaque duel ; en Expert, l’adversaire en impose une. Les statistiques de base vont de 1 à 25, avec un total fixe selon la rareté, et peuvent dépasser 25 après évolution. Chaque légendaire a une capacité passive (liste dans LISEZ-MOI.md et dans les règles du jeu). Les gains (pièces et cartes) dépendent du palier atteint. Les decks et le parcours sont inclus dans l’export de sauvegarde.
 - **Préfixes et suffixes communs** : deux communes du deck qui partagent un préfixe (Saint-, Mont-, Ker-…) ou un suffixe (-y, -ville, -heim…) gagnent chacune +1 à une statistique. L’éditeur de deck indique les groupes actifs ; la liste complète se trouve dans « Règles et récompenses » et dans `LISEZ-MOI.md`.
 - **Classement Elo (Expert)** : une cote qui démarre à 1000 évolue à chaque duel Expert, avec des paliers de Hameau à Capitale. Se retirer compte comme une défaite. Pour vous mesurer à vos amis, échangez votre code de profil depuis le panneau « Cote Elo » de l’onglet Expéditions : il n’y a pas de serveur, donc pas de classement mondial. Vos anciennes sauvegardes restent valables.
